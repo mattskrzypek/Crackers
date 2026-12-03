@@ -1,3 +1,20 @@
 node_modules/
 dist/
 .pnpm-store/
+
+# Secrets, environment files, and private keys
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.local.json
+*.local.yaml
+*.local.yml
+*.local.toml
+credentials.json
+secrets/
+.secrets
